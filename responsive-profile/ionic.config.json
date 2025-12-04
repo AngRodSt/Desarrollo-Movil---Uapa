@@ -1,0 +1,7 @@
+{
+  "name": "responsive-profile",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "react-vite"
+}
